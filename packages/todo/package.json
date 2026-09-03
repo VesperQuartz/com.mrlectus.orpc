@@ -1,0 +1,27 @@
+{
+  "name": "@workspace/todo",
+  "type": "module",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./application/todo-service": "./dist/application/todo-service.mjs",
+    "./domain/todo": "./dist/domain/todo.mjs",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "test": "vp test run",
+    "typecheck": "tsc --noEmit",
+    "lint": "vp check --fix"
+  },
+  "dependencies": {
+    "effect": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@workspace/typescript-config": "workspace:*"
+  },
+  "peerDependencies": {
+    "typescript": "^6"
+  }
+}

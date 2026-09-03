@@ -1,13 +1,26 @@
 {
-	"name": "com.mrlectus.orpc",
-	"type": "module",
-	"devDependencies": {
-		"@biomejs/biome": "2.5.3",
-		"tsdown": "0.22.4",
-		"turbo": "^2.10.4"
-	},
-	"packageManager": "pnpm@11.10.0",
-	"peerDependencies": {
-		"typescript": "^6"
-	}
+  "name": "com.mrlectus.orpc",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2",
+    "vite-plus": "1.11.1"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "packageManager": "bun@1.5.0",
+  "trustedDependencies": [
+    "esbuild",
+    "vue-demi"
+  ]
 }
